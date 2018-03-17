@@ -49,11 +49,12 @@ body:after {
   margin-top: 2em;  
   text-align: center;
  }  
-body结束后页面会出现 The End的内容
+body
+结束后页面会出现 The End的内容
 ```
 
     6. **:before** 用来和 content 属性一起使用，设置在对象前(依据对象树的逻辑结构)发生的内容。
-    7. **:first** 设置页面容器第一页使用的样式。仅用于 @page 规则<br/>
+    7. **:first** 设置页面容器第一页使用的样式。仅用于 @page 规则
 @page :first { margin: 4cm }
     8. **:first-letter** 设置对象的第一个字符的样式
     9. ** :first-child** 设置E的第一个子对象元素<br/>
