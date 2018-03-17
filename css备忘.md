@@ -42,17 +42,6 @@ p>a{color:red;} a只能属于p的子一代，不能是其他
     3. **:visited** 设置访问后的状态
     4. **:active** 设置点击时的状态
     5. **:after** 来和 content 属性一起使用，设置在对象后(依据对象树的逻辑结构)发生的内容。
-```js
-body:after {  
-  content: "The End"; 
-  display: block;  
-  margin-top: 2em;  
-  text-align: center;
- }  
-body
-结束后页面会出现 The End的内容
-```
-
     6. **:before** 用来和 content 属性一起使用，设置在对象前(依据对象树的逻辑结构)发生的内容。
     7. **:first** 设置页面容器第一页使用的样式。仅用于 @page 规则
 @page :first { margin: 4cm }
