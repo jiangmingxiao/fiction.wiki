@@ -77,9 +77,9 @@ p:first-child{background-color:red;}第一个P标签背景为red.
     9. **E:nth-of-type(n)** 匹配同类型中第n个同级兄弟元素E
    10. **E:nth-last-of-type(n)** 匹配同类型中的倒数第n个同级兄弟元素E
 8. **UI元素状态伪类**
-    1. **E：enable** 匹配所有用户界面（form表单）中处于可用状态的元素E
-    2. **E：disable** 匹配所有用户界面（form表单）中处于不可用状态的E元素
-    3. **E：checked** 匹配所有用户界面（form表单）中处于选中状态的元素E
+    1. **E:enable** 匹配所有用户界面（form表单）中处于可用状态的元素E
+    2. **E:disable** 匹配所有用户界面（form表单）中处于不可用状态的E元素
+    3. **E:checked** 匹配所有用户界面（form表单）中处于选中状态的元素E
     4. **E::selection** 匹配E元素中被用户选中或处于高亮状态的部分
 9. **子串匹配的属性选择器**
    1. **E[att^="val"]** 匹配具有att属性、且值以val开头的E元素
