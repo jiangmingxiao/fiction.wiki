@@ -42,13 +42,14 @@ p>a{color:red;} a只能属于p的子一代，不能是其他
     3. **:visited** 设置访问后的状态
     4. **:active** 设置点击时的状态
     5. **:after** 来和 content 属性一起使用，设置在对象后(依据对象树的逻辑结构)发生的内容。
-    ```js
+```js
 body:after {  
   content: "The End"; body结束后页面会出现 The End的内容
   display: block;  
   margin-top: 2em;  
   text-align: center;
- }  ```
+ }  
+```
     6. **:before** 用来和 content 属性一起使用，设置在对象前(依据对象树的逻辑结构)发生的内容。
     7. **:first** 设置页面容器第一页使用的样式。仅用于 @page 规则<br/>
 @page :first { margin: 4cm }
@@ -59,15 +60,16 @@ p:first-child{background-color:red;}第一个P标签背景为red.
    11. **E:not(s)** 匹配所以不匹配选择符s的元素E
    12. **E:target** 对页面中的某个target元素指定样式，在用户单击了页面中的链接并且跳转到了target元素才会生效 匹配相关url指定的E元素
 ```js
-<style>
-:target{background-color:red};
-</style>
+<head>
+  <style>
+    :target{background-color:red};
+  </style>
 </head>
 <body>
-<a href="#one">one</a>
-<a href="#two">two</a>
-<a id="one">A部分</a>
-<a id="two">B部分</a>
+  <a href="#one">one</a>
+  <a href="#two">two</a>
+  <a id="one">A部分</a>
+  <a id="two">B部分</a>
 </body>
 当单击one时A部分显示红色，当单击two时B部分显红色
 ```
@@ -90,7 +92,7 @@ p:first-child{background-color:red;}第一个P标签背景为red.
 9. **子串匹配的属性选择器**
    1. **E[att^="val"]** 匹配具有att属性、且值以val开头的E元素
    2. **E[attr$="val"]** 匹配具有att属性、且值以val结尾的E元素
-   3. **E[attr*="val"]** 匹配具有att属性、且值中含有val的E元素
+   3. **E[attr\*="val"]** 匹配具有att属性、且值中含有val的E元素
    4. **E[attr]** 匹配具有attr属性的所以E元素
 
 
