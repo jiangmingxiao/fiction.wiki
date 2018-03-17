@@ -46,7 +46,7 @@ p>a{color:red;} a只能属于p的子一代，不能是其他
     7. **:first** 设置页面容器第一页使用的样式。仅用于 @page 规则
 @page :first { margin: 4cm }
     8. **:first-letter** 设置对象的第一个字符的样式
-    9. ** :first-child** 设置E的第一个子对象元素<br/>
+    9. **:first-child** 设置E的第一个子对象元素<br/>
 p:first-child{background-color:red;}第一个P标签背景为red.
    10. **:first-line** 设置第一行的样式
    11. **E:not(s)** 匹配所以不匹配选择符s的元素E
